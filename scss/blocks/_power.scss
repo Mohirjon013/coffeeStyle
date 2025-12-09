@@ -1,0 +1,30 @@
+// power section start 
+.power-section {
+    padding: 120px 0 100px 0;
+}
+.power {
+    width: 658px;
+    margin: 0 auto;
+    text-align: center;
+}
+.power__title {
+    color: rgba(29, 31, 46, 1);
+    font-size: 28px;
+    font-weight: 400;
+    line-height: 40px;
+}
+.power__text {
+    margin: 16px 0 21px 0;
+    color: rgba(29, 31, 46, 0.7);
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 28px;
+}
+.power__link {
+    padding-bottom: 2px;
+    border-bottom: 2px solid  rgba(162, 95, 75, 0.2);
+    color: rgba(162, 95, 75, 1);
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 28px;
+}

@@ -1,0 +1,228 @@
+@font-face {
+  font-display: swap;
+  font-family: "Karla";
+  font-style: normal;
+  font-weight: 400;
+  src: url("../fonts/karla-v33-latin-regular.woff2") format("woff2");
+}
+* {
+  margin: 0;
+  padding: 0;
+  text-decoration: none;
+  list-style: none;
+  box-sizing: border-box;
+  font-family: "Karla";
+}
+
+.header, .feature__list {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.container {
+  width: 940px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.site-header {
+  padding: 25px 0;
+}
+
+.header__logo-img {
+  display: inline-block;
+}
+
+.navbar__list {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.navbar__link {
+  color: rgb(29, 31, 46);
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 18px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.header__btn {
+  width: 92px;
+  padding: 4px 0;
+  display: flex;
+  justify-content: center;
+  position: relative;
+  border: none;
+  background-color: transparent;
+  color: rgb(29, 31, 46);
+  text-align: center;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 18px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  background-image: url(../images/basket.svg);
+  background-repeat: no-repeat;
+  background-size: 16px 20px;
+  background-position: left 0px;
+  cursor: pointer;
+}
+.header__btn::before {
+  content: "";
+  width: 100%;
+  height: 2px;
+  position: absolute;
+  bottom: 0;
+  left: 0%;
+  opacity: 30%;
+  transition: 0.3s all linear;
+}
+.header__btn:hover::before {
+  left: 0;
+  background-color: rgba(162, 95, 75, 0.3019607843);
+}
+
+.header__btn--counter {
+  width: 20px;
+  height: 18px;
+  position: absolute;
+  right: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: rgb(255, 255, 255);
+  background-color: #1D1F2E;
+  font-size: 11px;
+  font-weight: 400;
+  line-height: 18px;
+  border: none;
+  border-radius: 50%;
+}
+
+.hero-section {
+  padding: 159px 0 177px 0;
+  background-image: url(../images/hero-bg.png);
+  background-repeat: no-repeat;
+  background-size: 100%;
+  background-position: bottom;
+}
+
+.hero {
+  width: 793px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.hero__strong {
+  color: rgb(255, 255, 255);
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 18px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.hero__title {
+  padding: 10px 0;
+  color: rgb(255, 255, 255);
+  font-size: 47px;
+  font-weight: 400;
+  line-height: 60px;
+}
+
+.hero__text {
+  margin-bottom: 48px;
+  color: white;
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 30px;
+}
+
+.hero__btn {
+  width: 231px;
+  text-align: center;
+  border: none;
+  color: rgb(29, 31, 46);
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 18px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.power-section {
+  padding: 120px 0 100px 0;
+}
+
+.power {
+  width: 658px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.power__title {
+  color: rgb(29, 31, 46);
+  font-size: 28px;
+  font-weight: 400;
+  line-height: 40px;
+}
+
+.power__text {
+  margin: 16px 0 21px 0;
+  color: rgba(29, 31, 46, 0.7);
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 28px;
+}
+
+.power__link {
+  padding-bottom: 2px;
+  border-bottom: 2px solid rgba(162, 95, 75, 0.2);
+  color: rgb(162, 95, 75);
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 28px;
+}
+
+.feature__title-wrapper {
+  text-align: center;
+}
+
+.feature__title {
+  display: inline-block;
+  position: relative;
+  padding: 0 45px;
+  margin-bottom: 100px;
+  color: rgb(29, 31, 46);
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 18px;
+  letter-spacing: 2px;
+  text-align: center;
+  text-transform: uppercase;
+}
+.feature__title::before {
+  content: "";
+  width: 30px;
+  height: 1px;
+  background-color: antiquewhite;
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  margin: auto 0;
+}
+.feature__title::after {
+  content: "";
+  width: 30px;
+  height: 1px;
+  background-color: antiquewhite;
+  position: absolute;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  margin: auto 0;
+}/*# sourceMappingURL=main.css.map */

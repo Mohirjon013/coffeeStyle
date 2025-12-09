@@ -1,0 +1,52 @@
+// feature section start
+
+.feature__title-wrapper{
+    text-align: center;
+}
+.feature__title{
+    display: inline-block;
+    position: relative;
+    padding: 0 45px ;
+    margin-bottom: 100px;
+    color: rgba(29, 31, 46, 1);
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 18px;
+    letter-spacing: 2px;
+    text-align: center;
+    text-transform: uppercase;
+    
+    &::before {
+        content: "";
+        width: 30px;
+        height: 1px;
+        background-color: antiquewhite;
+        position: absolute;
+        left: 0;
+        top: 0;
+        bottom: 0;
+        margin: auto 0;
+    }
+    &::after {
+        content: "";
+        width: 30px;
+        height: 1px;
+        background-color: antiquewhite;
+        position: absolute;
+        right: 0;
+        top: 0;
+        bottom: 0;
+        margin: auto 0;
+        
+    }
+}
+.feature__item {
+}
+.mugs {
+}
+.mugs__text {
+}
+.mugs__strong {
+}
+.mugs__content-wrapper {
+}

@@ -1,0 +1,46 @@
+// hero section start 
+.hero-section {
+    padding: 159px 0 177px 0;
+    background-image: url(../images/hero-bg.png);
+    background-repeat: no-repeat;
+    background-size: 100%;
+    background-position: bottom;
+}
+.hero {
+    width: 793px;
+    margin: 0 auto;
+    text-align: center;
+}
+.hero__strong {
+    color: rgba(255, 255, 255, 1);
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 18px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+.hero__title {
+    padding: 10px 0;
+    color: rgba(255, 255, 255, 1);
+    font-size: 47px;
+    font-weight: 400;
+    line-height: 60px;
+}
+.hero__text {
+    margin-bottom: 48px;
+    color: white;
+    font-size: 17px;
+    font-weight: 400;
+    line-height: 30px;
+}
+.hero__btn {
+    width: 231px;
+    text-align: center;
+    border: none;
+    color: rgba(29, 31, 46, 1);
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 18px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
