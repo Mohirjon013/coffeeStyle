@@ -1,0 +1,94 @@
+// update section start 
+.update-section {
+    padding: 80px;
+    background-color: #1D1F2E;
+}
+.update__title-wrapper {
+    text-align: center;
+}
+.update__subtitle {
+    display: inline-block;
+    position: relative;
+    padding: 0 45px ;
+    margin-bottom: 14px;
+    color: #FFFFFF;
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 18px;
+    letter-spacing: 2px;
+    text-align: center;
+    text-transform: uppercase;
+    
+    &::before {
+        content: "";
+        width: 30px;
+        height: 1px;
+        background-color: #2F313E;
+        position: absolute;
+        left: 0;
+        top: 0;
+        bottom: 0;
+        margin: auto 0;
+    }
+    &::after {
+        content: "";
+        width: 30px;
+        height: 1px;
+        background-color: #2F313E;
+        position: absolute;
+        right: 0;
+        top: 0;
+        bottom: 0;
+        margin: auto 0;
+    }
+}
+.update{
+    width: 489px;
+    margin: 0 auto;
+    text-align: center;
+}
+.update__title {
+    margin-bottom: 25px;
+    color: rgba(255, 255, 255, 1);
+    font-size: 36px;
+    font-weight: 400;
+    line-height: 50px;
+}
+.update__form {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.update__form > input{
+    width: 350px;
+    padding: 18px 40px;
+    color: #FFFFFF;
+    background-color: transparent;
+    border: none;
+    outline: none;
+    border: 1px solid rgba(47, 48, 62, 1);
+    transition: 0.3s all linear;
+}
+.update__form > input:focus{
+    border-color: rgba(255, 255, 255, 0.616);
+}
+.update__form > button{
+    width: 129px;
+    padding: 16px 0;
+    color: rgba(0, 0, 0, 1);
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 18px;
+    letter-spacing: 2px;
+    text-align: center;
+    text-transform: uppercase;
+    border: none;
+    border: 1px solid transparent;
+    transition: 0.3s all linear;
+    cursor: pointer;
+    &:hover{
+        background-color: transparent;
+        color: white;
+        border-color: white;
+    }
+}

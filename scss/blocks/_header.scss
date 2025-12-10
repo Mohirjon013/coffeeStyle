@@ -1,6 +1,11 @@
 // Site header start 
 .site-header {
+    z-index: 10;
+    position: sticky;
+    top: 0;
     padding: 25px 0;
+    background-color: white;
+    box-shadow: 0 0 2px 0.5px rgba(29, 31, 46, 1);
 }
 .header__logo-img {
     display: inline-block;
@@ -17,6 +22,10 @@
     line-height: 18px;
     letter-spacing: 2px;
     text-transform: uppercase;
+    transition: 0.3s all linear;
+    &:hover{
+        color: black;
+    }
 }
 .header__btn {
     width: 92px;
@@ -51,6 +60,7 @@
     &:hover::before{
         left: 0;
         background-color: #A25F4B4D;
+        opacity: 0.8;
     }
 }
 .header__btn--counter{

@@ -5,9 +5,10 @@
     list-style: none;
     box-sizing: border-box;
     font-family: 'Karla';
+    scroll-behavior: smooth;
 }
 
-.header, .feature__list{
+.header, .feature__list, .footer, .footer__list{
     display: flex;
     align-items: center;
     justify-content: space-between;

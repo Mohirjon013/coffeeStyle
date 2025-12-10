@@ -1,5 +1,7 @@
 // feature section start
-
+.feature-section{
+    padding-bottom: 119px;
+}
 .feature__title-wrapper{
     text-align: center;
 }
@@ -20,7 +22,7 @@
         content: "";
         width: 30px;
         height: 1px;
-        background-color: antiquewhite;
+        background-color: #ECECED;
         position: absolute;
         left: 0;
         top: 0;
@@ -31,7 +33,7 @@
         content: "";
         width: 30px;
         height: 1px;
-        background-color: antiquewhite;
+        background-color: #ECECED;
         position: absolute;
         right: 0;
         top: 0;
@@ -40,13 +42,37 @@
         
     }
 }
-.feature__item {
+.feature__list{
+    width: 100%;
 }
-.mugs {
+.feature__item {
+    width: 460px;
+    text-align: center;
 }
 .mugs__text {
+    margin: 35px 0 5px 0;
+    color: rgba(29, 31, 46, 1);
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 30px;
 }
 .mugs__strong {
+    color: rgba(29, 31, 46, 0.7);
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 28px;
 }
-.mugs__content-wrapper {
+.mugs__strong-color{
+    color: rgba(162, 95, 75, 1);
+    font-size: 19px;
+    font-weight: 400;
+    line-height: 32px;
+}
+.mugs__content-wrapper > span{
+    margin-left: 10px;
+    color: rgba(29, 31, 46, 0.4);
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 28px;
+    text-decoration-line: line-through;
 }

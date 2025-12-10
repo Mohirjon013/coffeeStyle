@@ -5,10 +5,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="icon" href="./images/site-logo.svg">
     <link rel="stylesheet" href="./css/main.css">
-    <title>2-dars</title>
+    <title>coffeeStyle</title>
 </head>
 <body>
-    <header class="site-header">
+    <header id="home" class="site-header">
         <div class="container">
             <div class="header">
                 <a href="/" class="header__logo-img">
@@ -17,22 +17,22 @@
                 <nav class="header__navbar navbar">
                     <ul class="navbar__list">
                         <li class="navbar__link">
-                            <a class="navbar__link" href="">Home</a>
+                            <a class="navbar__link" href="/">Home</a>
                         </li>
                         <li class="navbar__item">
-                            <a class="navbar__link" href="">Our Products</a>
+                            <a class="navbar__link" href="#product">Our Products</a>
                         </li>
                         <li class="navbar__item">
-                            <a class="navbar__link" href="">Blog</a>
+                            <a class="navbar__link" href="#blog">Blog</a>
                         </li>
                         <li class="navbar__item">
-                            <a class="navbar__link" href="">About</a>
+                            <a class="navbar__link" href="#about">About</a>
                         </li>
                         <li class="navbar__item">
-                            <a class="navbar__link" href="">Contact</a>
+                            <a class="navbar__link" href="#contact">Contact</a>
                         </li>
                         <li class="navbar__item">
-                            <a class="navbar__link" href="">Styleguide</a>
+                            <a class="navbar__link" href="#styleguide">Styleguide</a>
                         </li>
                     </ul>
                 </nav>
@@ -54,7 +54,7 @@
                 </div>
             </div>
         </section>
-        <section class="power-section">
+        <section id="about" class="power-section">
             <div class="container">
                 <div class="power">
                     <h2 class="power__title">Even the all-powerful Pointing has no control about the blind texts.</h2>
@@ -63,7 +63,7 @@
                 </div>
             </div>
         </section>
-        <section class="feature-section">
+        <section id="styleguide" class="feature-section">
             <div class="container">
                 <div class="feature__title-wrapper">
                     <h2 class="feature__title">Featured Mugs</h2>
@@ -78,13 +78,181 @@
                         <img src="./images/feature-img2.png" alt="feature-img2" width="460" height="540">
                         <p class="mugs__text">Golden Designers Mug</p>
                         <div class="mugs__content-wrapper">
-                            <strong class="mugs__strong">$50.00</strong>
+                            <strong class="mugs__strong mugs__strong-color">$50.00</strong>
                             <span>$ 69.00 USD</span>
                         </div>
                     </li>
                 </ul>
             </div>
         </section>
+        <section id="product" class="product-section">
+            <div class="container">
+                <div class="product__title-wrapper">
+                    <h2 class="product__title">More Products</h2>
+                </div>
+                <ul class="product__list">
+                    <li class="product__item cup">
+                        <img src="./images/red-coffee.png" alt="red-coffee" width="300" height="380">
+                        <p class="cup__text">Red Love Cup</p>
+                        <div class="cup__content-wrapper">
+                            <strong class="cup__strong cup__strong-color">$25.00</strong>
+                            <span>$ 37.00 USD</span>
+                        </div>
+                    </li>
+                    <li class="product__item cup">
+                        <img src="./images/black-tea.png" alt="black-tea" width="300" height="380">
+                        <p class="cup__text">Black Tea Cup</p>
+                        <div class="cup__content-wrapper">
+                            <strong class="cup__strong cup__strong-color">$15.00</strong>
+                            <span>$ 29.00 USD</span>
+                        </div>
+                    </li>
+                    <li class="product__item cup">
+                        <img src="./images/b&m-mug.png" alt="b&m-mug" width="300" height="380">
+                        <p class="cup__text">B&W Essentials Mug</p>
+                        <strong class="cup__strong">$ 19.00 USD</strong>
+                    </li>
+                    <li class="product__item cup">
+                        <img src="./images/winter-mug.png" alt="winter-mug" width="300" height="380">
+                        <p class="cup__text">Winter Style Mug</p>
+                        <strong class="cup__strong">$ 25.00 USD</strong>
+                    </li>
+                    <li class="product__item cup">
+                        <img src="./images/ceramic-tea.png" alt="ceramic-tea" width="300" height="380">
+                        <p class="cup__text">Ceramic Tea</p>
+                        <strong class="cup__strong">$ 46.00 USD</strong>
+                    </li>
+                    <li class="product__item cup">
+                        <img src="./images/bar-cup.png" alt="b&m-mug" width="300" height="380">
+                        <p class="cup__text">No Handle Bar Cup</p>
+                        <strong class="cup__strong">$ 34.00 USD</strong>
+                    </li>
+                    <li class="product__item cup">
+                        <img src="./images/espresso-cup.png" alt="espresso-cup" width="300" height="380">
+                        <p class="cup__text">Espresso Cup by Mugs.co</p>
+                        <strong class="cup__strong">$ 25.00 USD</strong>
+                    </li>
+                    <li class="product__item cup">
+                        <img src="./images/pink-ceramic.png" alt="pink-ceramic" width="300" height="380">
+                        <p class="cup__text">Pink Premium Ceramic</p>
+                        <strong class="cup__strong">$ 99.00 USD</strong>
+                    </li>
+                    <li class="product__item cup">
+                        <img src="./images/summer-cup.png" alt="summer-cup" width="300" height="380">
+                        <p class="cup__text">Summer Designer Cup</p>
+                        <strong class="cup__strong">$ 29.00 USD</strong>
+                    </li>
+                </ul>
+            </div>
+        </section>
+        <section class="offer-section">
+            <div class="container">
+                <div class="offer__title-wrapper">
+                    <h2 class="offer__title">Buy 2 mugs and get a coffee magazine free</h2>
+                </div>
+                <div class="offer">
+                    <ul class="offer__list">
+                        <li class="offer_item">
+                            <img src="./images/paper-img.png" alt="paper-img" width="280" height="280">
+                        </li>
+                        <li class="offer__item">
+                            <img src="./images/hand-cup.png" alt="hand-cup" width="160" height="130">
+                            <img src="./images/honey-tea.png" alt="honey-tea" width="160" height="130">
+                        </li>
+                    </ul>
+                    <div class="offer__conteny-wrapper">
+                        <strong class="offer__strong">Premium Offer</strong>
+                        <h3 class="offer__subtitle">Get our Coffee <br> Magazine</h3>
+                        <p class="offer__text">The most versatile furniture system ever <br> created. Designed to fit your life.</p>
+                        <a class="offer__link" href="#">Start Shopping</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="bg-image-section"></section>
+        <section id="blog" class="stories-section">
+            <div class="container">
+                <div class="stories__title-wrapper">
+                    <h2 class="stories__title">Behind the mugs, lifestyle stories.</h2>
+                </div>
+                <ul class="stories__list">
+                    <li class="stories__item">
+                        <img src="./images/stories-img1.png" alt="stories-img1" width="300" height="300" >
+                        <h3 class="stories__subtitle">Health Check: why do I get a headache when I haven’t had <br> my coffee?</h3>
+                        <p class="stories__text">
+                            It is a paradisematic country, in which roasted parts of sentences fly into <br> your mouth.
+                        </p>
+                        <strong class="stories__strong">October 9, 2018</strong>
+                    </li>
+                    <li class="stories__item">
+                        <img src="./images/stroies-img2.png" alt="stories-img2" width="300" height="300" >
+                        <h3 class="stories__subtitle">How long does a cup of coffee keep you awake?</h3>
+                        <p class="stories__text">
+                            It is a paradisematic country, in which roasted parts. Vel qui et ad voluptatem.
+                        </p>
+                        <strong class="stories__strong">October 9, 2018</strong>
+                    </li>
+                    <li class="stories__item">
+                        <img src="./images/stroies-img3.png" alt="stories-img3" width="300" height="300" >
+                        <h3 class="stories__subtitle">Recent research suggests that heavy coffee drinkers may reap health benefits.</h3>
+                        <p class="stories__text">
+                            It is a paradisematic country, in which roasted parts of sentences fly into <br> your mouth.
+                        </p>
+                        <strong class="stories__strong">October 9, 2018</strong>
+                    </li>
+                </ul>
+            </div>
+        </section>
+        <section class="update-section">
+            <div class="container">
+                <div class="update__title-wrapper">
+                        <h3 class="update__subtitle">Sign up and get free coffee bags</h3>
+                    </div>
+                <div class="update">
+                    <h2 class="update__title">Coffee Updates</h2>
+                    <form target="_blank" class="update__form" action="https://echo.htmlacademy.ru" method="post" >
+                        <input type="text" name="user_text" placeholder="customer @coffestyle.io" autocomplete="off" required> 
+                        <button type="submit">subscribe</button>
+                    </form>
+                </div>
+            </div>
+        </section>
     </main>
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer">
+                <div class="footer__logo-wrapper">
+                    <a class="footer__logo-link" href="/">
+                        <img src="./images/site-logo.svg" alt="site-logo" width="111" height="24">
+                    </a>
+                    <p>Delivering the best coffee life since 1996. From coffee geeks to the real ones.</p>
+                    <span>CoffeeStyle Inc. © 1996</span>
+                </div>
+                <ul class="footer__list">
+                    <li class="footer__item">
+                        <strong>Menu</strong>
+                        <a class="footer__link" href="/">Home</a>
+                        <a class="footer__link" href="#product">Our Products</a>
+                        <a class="footer__link" href="#about">About</a>
+                        <a class="footer__link" href="#contact">Contact</a>
+                        <a class="footer__link" href="#styleguide">Styleguide</a>
+                    </li>
+                    <li class="footer__item">
+                        <strong>Follow Us</strong>
+                        <a target="_blank" class="footer__link" href="https://www.facebook.com/">Facebook</a>
+                        <a target="_blank" class="footer__link" href="https://www.instagram.com/">Instagram</a>
+                        <a target="_blank" class="footer__link" href="https://nl.pinterest.com/">Pinterest</a>
+                        <a target="_blank" class="footer__link" href="https://twitter.com/">Twitter</a>
+                    </li>   
+                </ul>
+                <div id="contact" class="footer__contact">
+                    <strong>Contact Us</strong>
+                    <p class="footer__contact__text">We’re Always Happy to Help</p>
+                    <p class="footer__contact__subtext">us@coffeestyle.io</p>
+                    <span>Powered by Mohirjon</span>
+                </div>
+            </div>
+        </div>
+    </footer>
 </body>
-</html>
+</html> 
